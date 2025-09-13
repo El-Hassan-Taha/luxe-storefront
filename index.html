@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE - Premium Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">LUXE</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="icon" onclick="toggleSearch()">🔍</div>
+                <div class="icon" onclick="toggleAccount()">👤</div>
+                <div class="icon" onclick="toggleCart()">
+                    🛒
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>REDEFINE LUXURY</h1>
+            <p>Discover exclusive fashion pieces that embody sophistication and modern elegance</p>
+            <a href="#collections" class="cta-button">
+                <span>EXPLORE COLLECTIONS</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="collections" id="collections">
+        <h2 class="section-title fade-in">Featured Collections</h2>
+        
+        <div class="filter-tabs fade-in">
+            <div class="filter-tab active" onclick="filterCollection('all', event)">All</div>
+            <div class="filter-tab" onclick="filterCollection('women', event)">Women</div>
+            <div class="filter-tab" onclick="filterCollection('men', event)">Men</div>
+            <div class="filter-tab" onclick="filterCollection('accessories', event)">Accessories</div>
+        </div>
+
+        <div class="collection-grid fade-in">
+            <div class="collection-card" data-category="women">
+                <div class="card-content">
+                    <h3>Evening Elegance</h3>
+                    <p>Sophisticated dresses for special occasions</p>
+                    <button class="card-button">View Collection</button>
+                </div>
+            </div>
+            <div class="collection-card" data-category="men">
+                <div class="card-content">
+                    <h3>Modern Gentleman</h3>
+                    <p>Contemporary suits and formal wear</p>
+                    <button class="card-button">View Collection</button>
+                </div>
+            </div>
+            <div class="collection-card" data-category="accessories">
+                <div class="card-content">
+                    <h3>Luxury Accessories</h3>
+                    <p>Premium bags, watches, and jewelry</p>
+                    <button class="card-button">View Collection</button>
+                </div>
+            </div>
+            <div class="collection-card" data-category="women">
+                <div class="card-content">
+                    <h3>Street Luxe</h3>
+                    <p>High-end streetwear and casual fashion</p>
+                    <button class="card-button">View Collection</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section class="products" id="products">
+        <h2 class="section-title fade-in">Trending Now</h2>
+        
+        <div class="product-grid fade-in">
+            <div class="product-card">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h4>Silk Evening Dress</h4>
+                    <div class="product-price">$1,299</div>
+                    <button class="quick-view" onclick="quickView('dress1')">Quick View</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h4>Designer Handbag</h4>
+                    <div class="product-price">$899</div>
+                    <button class="quick-view" onclick="quickView('bag1')">Quick View</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h4>Premium Watch</h4>
+                    <div class="product-price">$2,499</div>
+                    <button class="quick-view" onclick="quickView('watch1')">Quick View</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"></div>
+                <div class="product-info">
+                    <h4>Luxury Sneakers</h4>
+                    <div class="product-price">$699</div>
+                    <button class="quick-view" onclick="quickView('sneakers1')">Quick View</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content fade-in">
+            <h2>Our Story</h2>
+            <p>LUXE represents the pinnacle of modern fashion, where timeless elegance meets contemporary innovation. Founded on the principle that luxury should be accessible yet exclusive, we curate collections that speak to the discerning individual.</p>
+            <p>Our commitment to craftsmanship, sustainability, and ethical practices drives every decision we make. From sourcing the finest materials to partnering with skilled artisans, we ensure that each piece in our collection embodies the essence of true luxury.</p>
+            <p>Experience fashion that transcends trends and defines your unique style story.</p>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-content fade-in">
+            <h2>Stay In Style</h2>
+            <p>Be the first to discover our latest collections and exclusive offers</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email" id="newsletter-email">
+                <button onclick="subscribe()">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Care</h3>
+                <a href="#contact">Contact Us</a>
+                <a href="#shipping">Shipping Info</a>
+                <a href="#returns">Returns</a>
+                <a href="#size-guide">Size Guide</a>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#cookies">Cookie Policy</a>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <p>Follow us for style inspiration</p>
+                <div class="social-icons">
+                    <div class="social-icon">📱</div>
+                    <div class="social-icon">📷</div>
+                    <div class="social-icon">🐦</div>
+                    <div class="social-icon">📘</div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LUXE. All rights reserved. Crafted with passion for fashion.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-items">
+            <p style="opacity: 0.6; text-align: center; margin-top: 50px;">Your cart is empty</p>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-box">
+            <input type="text" class="search-input" placeholder="Search for products..." id="search-input">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
